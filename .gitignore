@@ -1,0 +1,30 @@
+# 金鑰與本機設定
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 只留在本機的測試資料
+tests/fixtures/
+
+# 私人檔案與個人資料
+private/
+*.pdf
+/trading_journal*.csv
+
+# 系統與編輯器
+*.stackdump
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
